@@ -1,0 +1,5 @@
+Xol;/images/av1.png;2;0;1;7.28
+Spongi;/images/av4.png;1;1;1;8.290000000000001
+Dani;/images/av3.png;2;0;1;6.33
+Dani00;/images/av2.png;1;0;1;5.96
+Pro;/images/av4.png;1;0;1;7.960000000000001
